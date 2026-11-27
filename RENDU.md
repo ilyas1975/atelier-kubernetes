@@ -1,6 +1,6 @@
 # Rendu — Atelier Kubernetes
 
-**ABBAS ILYAS
+**Nom / Prénom :** ABBAS Ilyas
 **Groupe :** RS1
 
 ---
@@ -58,8 +58,8 @@
 ## Bonus (facultatif)
 
 14. Bonus réalisés et remarques :
-    > Aucun.
+    > Bonus A : Ingress Traefik sur le port 8081, le site reste accessible sans port-forward même quand on supprime des pods. Bonus B : readinessProbe HTTP sur `/` (port 80) et requests/limits de ressources (50m/100m CPU, 32Mi/64Mi mémoire).
 
 ---
 
-**Score obtenu avec `./scripts/check.sh` :** ... / ...
+**Score obtenu avec `./scripts/check.sh` :** 18 / 18
